@@ -1,5 +1,5 @@
 package Arrays;
-
+// This program prints all even numbers from an array
 public class AllEven {
     public static void main(String[] args) {
         int arr[] ={23,45,89,34,12};
